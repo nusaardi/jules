@@ -1,0 +1,311 @@
+/* Basic Reset & Body Styling */
+:root {
+    --primary-color: #007BFF; /* A calming blue */
+    --secondary-color: #F8F9FA; /* Light grey background */
+    --dark-color: #343A40; /* Dark text */
+    --light-color: #FFFFFF;
+    --highlight-color: #28A745; /* Green for recommended plan */
+    --font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header & Navigation */
+header {
+    background: var(--light-color);
+    padding: 1rem 5%;
+    border-bottom: 1px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* Call-to-Action Buttons */
+.cta-button {
+    text-decoration: none;
+    color: var(--primary-color);
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+.cta-button-main {
+    text-decoration: none;
+    color: var(--light-color);
+    background-color: var(--primary-color);
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.cta-button-main:hover {
+    opacity: 0.9;
+}
+
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 5rem 2rem;
+    background-color: var(--secondary-color);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    max-width: 800px;
+    margin: 0 auto 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+.hero .promo-info {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+/* General Section Styling */
+section {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 3rem;
+}
+
+/* How It Works Section */
+.how-it-works .steps {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    text-align: left;
+}
+
+.how-it-works .step {
+    flex: 1;
+    background: var(--secondary-color);
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.how-it-works .step h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+/* Features Section */
+.features {
+     background-color: var(--secondary-color);
+}
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    text-align: left;
+}
+
+.feature-item {
+    background: var(--light-color);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+}
+
+.feature-item h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Pricing Section */
+.pricing-tiers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.tier {
+    flex: 1;
+    max-width: 350px;
+    min-width: 300px;
+    background: var(--light-color);
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tier:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.tier.recommended {
+    border: 2px solid var(--highlight-color);
+    transform: scale(1.05);
+}
+
+.tier h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.tier .price {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+.tier .price span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #6c757d;
+}
+
+.tier ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.tier ul li {
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.tier ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--highlight-color);
+}
+
+.tier .cta-button, .tier .cta-button-main {
+    width: 100%;
+    text-align: center;
+}
+
+.pricing .disclaimer {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #6c757d;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* FAQ Section */
+.faq {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--secondary-color);
+}
+
+.faq-item {
+    background: var(--light-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    text-align: left;
+    border: 1px solid #e0e0e0;
+}
+
+.faq-item h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: var(--dark-color);
+    color: var(--light-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    nav ul {
+        display: none; /* Simple hiding for mobile, can be replaced with hamburger menu */
+    }
+
+    .how-it-works .steps, .pricing-tiers {
+        flex-direction: column;
+    }
+
+    .tier.recommended {
+        transform: scale(1); /* Disable scaling on mobile for better layout */
+    }
+}
