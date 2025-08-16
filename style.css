@@ -1,10 +1,20 @@
-/* Basic Reset & Body Styling */
+/*
+   New CSS for Teman Batin - V2
+   - Calming gradients
+   - Lots of white space
+   - Rounded corners
+   - Clean, modern, and trustworthy feel
+*/
+
 :root {
-    --primary-color: #007BFF; /* A calming blue */
-    --secondary-color: #F8F9FA; /* Light grey background */
-    --dark-color: #343A40; /* Dark text */
-    --light-color: #FFFFFF;
-    --highlight-color: #28A745; /* Green for recommended plan */
+    --gradient-start: #E0F7FA; /* Light Cyan */
+    --gradient-end: #E8EAF6;   /* Light Indigo */
+    --primary-color: #3F51B5;  /* Indigo */
+    --secondary-color: #009688;/* Teal */
+    --dark-text: #263238;      /* Blue Grey */
+    --light-text: #546E7A;
+    --white-color: #FFFFFF;
+    --light-bg: #F5F7FA;
     --font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
@@ -16,296 +26,421 @@
 
 body {
     font-family: var(--font-family);
-    line-height: 1.6;
-    background-color: var(--light-color);
-    color: var(--dark-color);
+    line-height: 1.7;
+    background-color: var(--white-color);
+    color: var(--dark-text);
 }
 
 .container {
-    max-width: 1100px;
+    max-width: 1140px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
-/* Header & Navigation */
-header {
-    background: var(--light-color);
-    padding: 1rem 5%;
-    border-bottom: 1px solid #e0e0e0;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-nav .logo {
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: var(--primary-color);
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 2rem;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: var(--dark-color);
-    font-weight: 600;
-    transition: color 0.3s ease;
-}
-
-nav ul li a:hover {
-    color: var(--primary-color);
-}
-
-/* Call-to-Action Buttons */
-.cta-button {
-    text-decoration: none;
-    color: var(--primary-color);
-    background-color: transparent;
-    border: 2px solid var(--primary-color);
-    padding: 0.5rem 1.5rem;
-    border-radius: 8px;
-    font-weight: 700;
-    transition: all 0.3s ease;
-}
-
-.cta-button:hover {
-    background-color: var(--primary-color);
-    color: var(--light-color);
-}
-
-.cta-button-main {
-    text-decoration: none;
-    color: var(--light-color);
-    background-color: var(--primary-color);
-    padding: 0.8rem 2rem;
-    border-radius: 8px;
-    font-weight: 700;
-    transition: all 0.3s ease;
-    display: inline-block;
-}
-
-.cta-button-main:hover {
-    opacity: 0.9;
-}
-
-
-/* Hero Section */
-.hero {
-    text-align: center;
-    padding: 5rem 2rem;
-    background-color: var(--secondary-color);
-}
-
-.hero h1 {
-    font-size: 3rem;
-    font-weight: 800;
-    max-width: 800px;
-    margin: 0 auto 1rem;
-}
-
-.hero p {
-    font-size: 1.1rem;
-    max-width: 600px;
-    margin: 0 auto 2rem;
-}
-
-.hero .promo-info {
-    margin-top: 1rem;
-    font-size: 0.9rem;
-    color: #6c757d;
-}
-
 /* General Section Styling */
 section {
-    padding: 4rem 5%;
+    padding: 6rem 0;
     text-align: center;
 }
 
-section h2 {
-    font-size: 2.5rem;
+h1, h2, h3, h4 {
     font-weight: 800;
-    margin-bottom: 3rem;
 }
 
-/* How It Works Section */
-.how-it-works .steps {
-    display: flex;
-    justify-content: space-around;
-    gap: 2rem;
-    text-align: left;
-}
-
-.how-it-works .step {
-    flex: 1;
-    background: var(--secondary-color);
-    padding: 2rem;
-    border-radius: 12px;
-}
-
-.how-it-works .step h3 {
-    font-size: 1.5rem;
+h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
     margin-bottom: 1rem;
-    color: var(--primary-color);
 }
 
-/* Features Section */
-.features {
-     background-color: var(--secondary-color);
-}
-.feature-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    text-align: left;
-}
-
-.feature-item {
-    background: var(--light-color);
-    padding: 2rem;
-    border-radius: 12px;
-    border: 1px solid #e0e0e0;
-}
-
-.feature-item h4 {
-    font-size: 1.2rem;
-    margin-bottom: 0.5rem;
-}
-
-/* Pricing Section */
-.pricing-tiers {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 2rem;
-    flex-wrap: wrap;
-}
-
-.tier {
-    flex: 1;
-    max-width: 350px;
-    min-width: 300px;
-    background: var(--light-color);
-    border: 1px solid #e0e0e0;
-    border-radius: 12px;
-    padding: 2rem;
-    text-align: left;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.tier:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-}
-
-.tier.recommended {
-    border: 2px solid var(--highlight-color);
-    transform: scale(1.05);
-}
-
-.tier h3 {
-    font-size: 1.5rem;
-    margin-bottom: 1rem;
-    color: var(--primary-color);
-}
-
-.tier .price {
-    font-size: 2.5rem;
-    font-weight: 800;
+h2 {
+    font-size: 2.8rem;
     margin-bottom: 1.5rem;
 }
 
+p {
+    font-size: 1.1rem;
+    color: var(--light-text);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.alt-bg {
+    background-color: var(--light-bg);
+}
+
+/* Buttons */
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 2rem;
+}
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(63, 81, 181, 0.2);
+}
+.cta-button-outline {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+.cta-button-outline:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+
+/* 1. Hero Section */
+.hero {
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    padding: 8rem 0;
+}
+.hero .subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+.hero .mockup-placeholder {
+    background: var(--white-color);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    max-width: 400px;
+    margin: 3rem auto 0;
+    text-align: left;
+}
+
+/* 2. Social Proof */
+.social-proof h2 {
+    margin-bottom: 3rem;
+}
+.partner-logo h3 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+.partner-note {
+    font-size: 1rem;
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+.security-block {
+    margin-top: 4rem;
+    background: var(--light-bg);
+    padding: 3rem;
+    border-radius: 16px;
+}
+.security-block h3 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+.security-points {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+.security-points .point {
+    max-width: 300px;
+}
+.security-points .point .icon {
+    font-size: 2rem;
+}
+.security-points .point h4 {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+}
+
+/* 3 & 4. Feature Sections */
+.feature-section .container {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    text-align: left;
+}
+.feature-section:nth-child(even) .container {
+    flex-direction: row-reverse;
+}
+.feature-content, .feature-visual {
+    flex: 1;
+}
+.feature-content h2 {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+.feature-content p {
+    text-align: left;
+    margin: 0;
+    max-width: 100%;
+}
+.feature-content ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 2rem;
+}
+.feature-content ul li {
+    padding-left: 2rem;
+    position: relative;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+.feature-content ul li::before {
+    content: '✓';
+    color: var(--secondary-color);
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.feature-visual .mockup-placeholder {
+    background: var(--white-color);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.feature-cards {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+.feature-cards .card {
+    flex: 1;
+    background: var(--white-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+    height: 200px;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 5. Onboarding */
+.onboarding .steps {
+    display: flex;
+    gap: 2rem;
+    margin-top: 4rem;
+    text-align: center;
+}
+.onboarding .step .icon {
+    font-size: 3rem;
+}
+.onboarding .step h4 {
+    font-size: 1.3rem;
+    margin: 1rem 0;
+}
+.bonus-offer {
+    margin-top: 4rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    background: var(--gradient-start);
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+/* 6. Pricing */
+.pricing {
+    background: var(--light-bg);
+}
+.pricing-tiers {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    margin-top: 4rem;
+}
+.tier {
+    flex: 1;
+    max-width: 360px;
+    background: var(--white-color);
+    border-radius: 16px;
+    padding: 2.5rem;
+    text-align: left;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    border: 2px solid transparent;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.tier h3 {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+}
+.tier .price {
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 1rem 0;
+}
 .tier .price span {
     font-size: 1rem;
     font-weight: 400;
-    color: #6c757d;
+    color: var(--light-text);
 }
-
 .tier ul {
     list-style: none;
-    margin-bottom: 2rem;
+    margin: 1.5rem 0;
+    flex-grow: 1;
 }
-
 .tier ul li {
-    margin-bottom: 0.75rem;
+    margin-bottom: 1rem;
     padding-left: 1.5rem;
     position: relative;
 }
-
 .tier ul li::before {
     content: '✓';
     position: absolute;
     left: 0;
-    color: var(--highlight-color);
+    color: var(--secondary-color);
 }
-
-.tier .cta-button, .tier .cta-button-main {
-    width: 100%;
-    text-align: center;
+.tier.recommended {
+    border-color: var(--primary-color);
+    transform: scale(1.05);
 }
-
-.pricing .disclaimer {
-    margin-top: 2rem;
+.promo-badge {
+    background: var(--primary-color);
+    color: var(--white-color);
     font-size: 0.9rem;
-    color: #6c757d;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
+    font-weight: 700;
+    padding: 0.3rem 1rem;
+    border-radius: 50px;
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
-/* FAQ Section */
-.faq {
-    max-width: 800px;
-    margin: 0 auto;
-    background-color: var(--secondary-color);
+/* 7. Testimonials */
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+}
+.testimonial-card {
+    background: var(--light-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: left;
+}
+.testimonial-card p {
+    font-style: italic;
+    color: var(--dark-text);
+    margin-bottom: 1.5rem;
+}
+.testimonial-card .author {
+    font-weight: 700;
 }
 
-.faq-item {
-    background: var(--light-color);
-    padding: 1.5rem;
+/* 8. FAQ */
+.faq-list {
+    max-width: 800px;
+    margin: 4rem auto 0;
+    text-align: left;
+}
+.faq-list details {
+    background: var(--white-color);
     border-radius: 8px;
     margin-bottom: 1rem;
-    text-align: left;
+    padding: 1.5rem;
     border: 1px solid #e0e0e0;
 }
-
-.faq-item h4 {
+.faq-list summary {
+    font-weight: 700;
     font-size: 1.2rem;
-    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+.faq-list details[open] summary {
+    color: var(--primary-color);
+}
+.faq-list details p {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e0e0e0;
+}
+
+/* Coming Soon */
+.coming-soon {
+    background: var(--gradient-end);
+    padding: 3rem 0;
+}
+.coming-soon h3 {
+    font-size: 1.5rem;
 }
 
 /* Footer */
 footer {
+    background: var(--dark-text);
+    color: var(--white-color);
+    padding: 4rem 0 2rem;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+.footer-content h4 {
+    font-size: 1.8rem;
+}
+.footer-links a {
+    color: #e0e0e0;
+    text-decoration: none;
+    margin: 0 1rem;
+    transition: color 0.3s ease;
+}
+.footer-links a:hover {
+    color: var(--white-color);
+}
+.copyright {
     text-align: center;
-    padding: 2rem;
-    background: var(--dark-color);
-    color: var(--light-color);
+    font-size: 0.9rem;
+    color: #bdbdbd;
 }
 
-/* Responsive Design */
+/* Responsive */
+@media (max-width: 992px) {
+    .feature-section .container {
+        flex-direction: column !important;
+    }
+    .feature-content, .feature-visual {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+     .feature-content h2, .feature-content p {
+        text-align: center;
+    }
+}
+
 @media (max-width: 768px) {
-    .hero h1 {
-        font-size: 2.5rem;
-    }
-
-    nav ul {
-        display: none; /* Simple hiding for mobile, can be replaced with hamburger menu */
-    }
-
-    .how-it-works .steps, .pricing-tiers {
+    h1 { font-size: 2.8rem; }
+    h2 { font-size: 2.2rem; }
+    .pricing-tiers, .onboarding .steps {
         flex-direction: column;
+        align-items: center;
     }
-
     .tier.recommended {
-        transform: scale(1); /* Disable scaling on mobile for better layout */
+        transform: scale(1);
+    }
+    .footer-content {
+        flex-direction: column;
+        gap: 2rem;
     }
 }

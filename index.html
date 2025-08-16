@@ -7,141 +7,228 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">Teman Batin</div>
-            <ul>
-                <li><a href="#fitur">Fitur</a></li>
-                <li><a href="#harga">Paket Harga</a></li>
-                <li><a href="#faq">FAQ</a></li>
-            </ul>
-            <a href="#" class="cta-button">Coba Gratis</a>
-        </nav>
-    </header>
 
-    <main>
-        <section class="hero">
-            <h1>Dapatkan Ketenangan Batin dengan AI Wellness Coach Pribadi Anda</h1>
-            <p>Teman Batin adalah partner wellness Anda di WhatsApp. Dapatkan program harian, meditasi terpandu, dan dukungan penuh untuk mengurangi stres, tidur lebih nyenyak, dan hidup lebih seimbang.</p>
-            <a href="#" class="cta-button-main">Mulai Perjalanan Wellness Anda</a>
-            <p class="promo-info">Dapatkan Ebook "Mindfulness 101" Gratis saat mendaftar!</p>
-        </section>
+    <!-- 1. Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>AI Wellness Coach Pribadi Anda.</h1>
+            <p class="subtitle">Temukan ketenangan, kelola stres, dan bangun kebiasaan positif bersama teman batin yang mengerti Anda seutuhnya.</p>
+            <div class="hero-visual">
+                <!-- Mockup ponsel yang menampilkan antarmuka chat utama aplikasi -->
+                <div class="mockup-placeholder">
+                    <p>"Selamat pagi, [Nama User]. Siap untuk memulai hari dengan energi positif? Kita mulai dengan meditasi singkat 5 menit, yuk?"</p>
+                </div>
+            </div>
+            <a href="#" class="cta-button">Mulai Perjalanan Anda</a>
+        </div>
+    </section>
 
-        <section id="cara-kerja" class="how-it-works">
-            <h2>Bagaimana Teman Batin Membantu Anda?</h2>
+    <!-- 2. Social Proof & Kepercayaan -->
+    <section class="social-proof">
+        <div class="container">
+            <h2>Dipercaya oleh Komunitas Positif</h2>
+            <div class="partner-logo">
+                <!-- Logo besar "Say Inspiratif" di tengah. -->
+                <h3>Say Inspiratif</h3>
+                <p class="partner-note">(Menunggu konfirmasi kemitraan) "Sebuah kolaborasi untuk menyebarkan getaran positif ke seluruh Indonesia."</p>
+            </div>
+            <div class="security-block">
+                <h3>Privasi Anda adalah Prioritas.</h3>
+                <div class="security-points">
+                    <div class="point">
+                        <span class="icon">🔒</span>
+                        <h4>Percakapan Rahasia</h4>
+                        <p>Semua interaksi Anda dengan AI Coach dienkripsi dan 100% rahasia.</p>
+                    </div>
+                    <div class="point">
+                        <span class="icon">🛡️</span>
+                        <h4>Data Anda Aman</h4>
+                        <p>Kami tidak menjual atau membagikan data pribadi Anda ke pihak lain.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Fitur 1: AI Coach yang Dipersonalisasi -->
+    <section id="fitur-ai" class="feature-section">
+        <div class="container">
+            <div class="feature-content">
+                <h2>Jawaban untuk Ketenangan Batin Anda.</h2>
+                <p>Dapatkan bimbingan yang dirancang khusus berdasarkan tujuan, preferensi, dan bahkan human design Anda. Bukan sekadar bot, tapi teman perjalanan wellness Anda.</p>
+                <ul>
+                    <li>Program Harian yang Adaptif</li>
+                    <li>Laporan Progres Mingguan</li>
+                    <li>Pengingat Cerdas (berhenti scroll, minum air, dll) via WhatsApp</li>
+                </ul>
+            </div>
+            <div class="feature-visual">
+                <!-- Mockup ponsel yang menampilkan "Laporan Mingguan" -->
+                <div class="mockup-placeholder">Laporan Mingguan: Mood, Stres, Tidur</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Fitur 2: Konten & Komunitas Eksklusif -->
+    <section id="fitur-konten" class="feature-section alt-bg">
+        <div class="container">
+            <div class="feature-content">
+                <h2>Lebih dari Sekadar Chatbot.</h2>
+                <p>Akses ratusan konten meditasi dan terhubung dengan komunitas suportif yang memiliki vibrasi sama.</p>
+                <div class="feature-cards">
+                    <div class="card">Mockup Perpustakaan Meditasi</div>
+                    <div class="card">Mockup Grup Chat Eksklusif</div>
+                    <div class="card">Mockup Chat dengan Inspirator</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Proses Onboarding yang Detail -->
+    <section class="onboarding">
+        <div class="container">
+            <h2>Hanya 3 Langkah untuk Memulai Transformasi Diri.</h2>
+            <p>"Kami perlu mengenal Anda lebih dalam agar dapat memberikan program yang 100% cocok untuk Anda."</p>
             <div class="steps">
                 <div class="step">
-                    <h3>1. Onboarding Personal</h3>
-                    <p>Saat pertama kali mendaftar, kami akan bertanya tentang tujuan utama Anda (tidur, cemas, dll.), tingkat stres, hingga preferensi aktivitas. Data ini 100% rahasia dan digunakan untuk personalisasi program Anda.</p>
+                    <span class="icon">📝</span>
+                    <h4>Isi Profil Wellness</h4>
+                    <p>Jawab beberapa pertanyaan singkat tentang tujuan, tingkat stres, dan kebiasaan Anda.</p>
                 </div>
                 <div class="step">
-                    <h3>2. Program Harian di WhatsApp</h3>
-                    <p>Anda akan menerima tips, tantangan, dan pengingat harian langsung di WhatsApp. Tidak perlu download aplikasi baru. Kami bisa ingatkan Anda untuk istirahat dari scrolling atau meditasi sejenak.</p>
+                    <span class="icon">🧠</span>
+                    <h4>AI Menganalisis</h4>
+                    <p>Sistem kami akan merancang program awal yang dipersonalisasi untuk Anda.</p>
                 </div>
                 <div class="step">
-                    <h3>3. Laporan & Penyesuaian</h3>
-                    <p>Dapatkan laporan kemajuan mingguan untuk melihat perkembangan Anda. AI kami akan terus belajar dan menyesuaikan program agar selalu relevan dengan kebutuhan Anda.</p>
+                    <span class="icon">🌱</span>
+                    <h4>Mulai Bertumbuh</h4>
+                    <p>Nikmati bimbingan harian, konten, dan dukungan komunitas.</p>
                 </div>
             </div>
-        </section>
+            <p class="bonus-offer">"Dapatkan Ebook Gratis '5 Langkah Menuju Mindfulness' setelah menyelesaikan onboarding!"</p>
+        </div>
+    </section>
 
-        <section id="fitur" class="features">
-            <h2>Fitur Unggulan Kami</h2>
-            <div class="feature-grid">
-                <div class="feature-item">
-                    <h4>AI Coach Personal</h4>
-                    <p>Program disusun khusus untuk Anda berdasarkan data onboarding yang detail.</p>
-                </div>
-                <div class="feature-item">
-                    <h4>Laporan Mingguan</h4>
-                    <p>Lacak progres dan rayakan pencapaian kecil setiap minggunya.</p>
-                </div>
-                <div class="feature-item">
-                    <h4>Akses Konten Meditasi</h4>
-                    <p>Ratusan konten meditasi terpandu untuk berbagai kebutuhan.</p>
-                </div>
-                <div class="feature-item">
-                    <h4>Reminder Cerdas</h4>
-                    <p>Atur pengingat untuk berhenti scroll, minum air, atau sekadar mengambil napas dalam.</p>
-                </div>
-                 <div class="feature-item">
-                    <h4>Input Audio & Gambar</h4>
-                    <p>Curhat atau kirim gambar makanan Anda, AI kami akan merespons (tersedia di paket tertentu).</p>
-                </div>
-                <div class="feature-item">
-                    <h4>Human Design Report</h4>
-                    <p>Pahami diri Anda lebih dalam dengan laporan Human Design personal (tersedia di paket tertentu).</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="harga" class="pricing">
-            <h2>Pilih Paket yang Tepat untuk Anda</h2>
+    <!-- 6. Paket Harga (Pricing Tiers) -->
+    <section id="harga" class="pricing">
+        <div class="container">
+            <h2>Pilih Paket yang Tepat untuk Anda.</h2>
             <div class="pricing-tiers">
                 <div class="tier">
-                    <h3>Paket Awal</h3>
+                    <h3>Teman Curhat</h3>
                     <p class="price">Rp 99.000<span>/bulan</span></p>
                     <ul>
-                        <li>Dukungan Penuh via Teks</li>
-                        <li>Personalisasi Program</li>
-                        <li>Tips Harian & Reminder Cerdas</li>
-                        <li>Akses Konten Meditasi Dasar</li>
+                        <li>AI Coach (Hanya Teks)</li>
+                        <li>Personalisasi Pengingat</li>
+                        <li>Tips Harian</li>
                     </ul>
-                    <a href="#" class="cta-button">Pilih Paket Awal</a>
+                    <a href="#" class="cta-button-outline">Pilih Paket</a>
                 </div>
                 <div class="tier recommended">
-                    <h3>Paket Pro</h3>
-                     <p class="price">Rp 299.000<span>/bulan</span></p>
+                    <h3>Teman Bertumbuh</h3>
+                    <p class="promo-badge">Paling Populer</p>
+                    <p class="price">Rp 299.000<span>/bulan</span></p>
                     <ul>
-                        <li>Semua di Paket Awal</li>
-                        <li><strong>Input & Respon Audio + Gambar</strong></li>
-                        <li><strong>Human Design Report Personal</strong></li>
-                        <li>Laporan Progres Mingguan Detail</li>
+                        <li>Semua fitur Paket Teman Curhat</li>
+                        <li>Interaksi via Audio & Gambar</li>
+                        <li>Human Design Report Awal</li>
+                        <li>Laporan Progres Mingguan</li>
                     </ul>
-                    <a href="#" class="cta-button-main">Pilih Paket Pro</a>
+                    <a href="#" class="cta-button">Pilih Paket</a>
                 </div>
                 <div class="tier">
-                    <h3>Paket Eksklusif</h3>
+                    <h3>Teman VIP</h3>
                     <p class="price">Rp 599.000<span>/bulan</span></p>
                     <ul>
-                        <li>Semua di Paket Pro</li>
-                        <li><strong>Grup WhatsApp Eksklusif</strong></li>
-                        <li><strong>Zoom Eksklusif dengan Figur Inspiratif*</strong></li>
-                        <li><strong>Voice Note AI dari Figur Inspiratif*</strong></li>
-                        <li>Diskon Spesial untuk Program Retreat</li>
+                        <li>Semua fitur Paket Teman Bertumbuh</li>
+                        <li>Akses Grup Eksklusif (Zoom & Chat)</li>
+                        <li>Voice Note AI dari Inspirator</li>
+                        <li>Diskon Spesial untuk Retreat</li>
                     </ul>
-                     <a href="#" class="cta-button">Pilih Paket Eksklusif</a>
+                    <a href="#" class="cta-button-outline">Pilih Paket</a>
                 </div>
             </div>
-             <p class="disclaimer">*Kolaborasi dengan figur inspiratif (Mas Sony, Bang Dame, Kang Abu dari Say Inspiratif) sedang dalam proses konfirmasi. Fitur akan tersedia setelah kesepakatan tercapai.</p>
-        </section>
+        </div>
+    </section>
 
-        <section id="faq" class="faq">
-            <h2>Pertanyaan yang Sering Diajukan</h2>
-            <div class="faq-item">
-                <h4>Bagaimana cara kerjanya?</h4>
-                <p>Setelah mendaftar dan memilih paket, Anda akan langsung terhubung dengan AI Coach kami melalui WhatsApp. Anda akan melalui proses onboarding singkat, dan program harian Anda akan dimulai esok harinya.</p>
+    <!-- 7. Testimoni Pengguna -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Disukai oleh Mereka yang Memilih Bertumbuh.</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"Fitur pengingat 'stop scrolling' via WA benar-benar mengubah hidup! Sekarang saya lebih sadar waktu dan tidak lagi kecanduan."</p>
+                    <div class="author">- Nama User 1 ★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Laporan mingguan membuat saya bisa melihat progres nyata dalam mengelola cemas. Sesuatu yang tidak pernah saya dapatkan sebelumnya."</p>
+                    <div class="author">- Nama User 2 ★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Grup eksklusifnya luar biasa! Bisa ngobrol dengan orang-orang yang sefrekuensi dan dapat bimbingan langsung itu priceless."</p>
+                    <div class="author">- Nama User 3 ★★★★★</div>
+                </div>
             </div>
-            <div class="faq-item">
-                <h4>Apakah data saya aman?</h4>
-                <p>Tentu. Kami menggunakan enkripsi standar industri dan tidak akan pernah membagikan data pribadi Anda. Data onboarding hanya digunakan untuk personalisasi program Anda.</p>
-            </div>
-            <div class="faq-item">
-                <h4>Bagaimana proses pembayarannya?</h4>
-                <p>Kami menggunakan Xendit sebagai payment gateway. Anda akan menerima link pembayaran setiap bulan untuk perpanjangan paket. Anda bisa berhenti kapan saja.</p>
-            </div>
-             <div class="faq-item">
-                <h4>Apa itu grup eksklusif?</h4>
-                <p>Ini adalah grup WhatsApp khusus untuk anggota paket Eksklusif. Anda bisa berinteraksi dengan anggota lain yang se-vibrasi dan mendapatkan info serta promo khusus langsung dari tim kami dan figur inspiratif.</p>
-            </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
+    <!-- 8. FAQ -->
+    <section id="faq" class="faq alt-bg">
+        <div class="container">
+            <h2>Ada pertanyaan? Kami punya jawaban.</h2>
+            <div class="faq-list">
+                <details>
+                    <summary>Bagaimana data pribadi saya akan digunakan?</summary>
+                    <p>Data Anda 100% rahasia dan hanya digunakan untuk personalisasi program. Kami tidak pernah menjual atau membagikan data Anda.</p>
+                </details>
+                <details>
+                    <summary>Apakah saya bisa membatalkan langganan kapan saja?</summary>
+                    <p>Tentu. Anda bisa membatalkan langganan kapan saja tanpa denda. Akses Anda akan berlanjut hingga akhir siklus penagihan.</p>
+                </details>
+                <details>
+                    <summary>Apakah chat dengan Mas Sony/Bang Dame/Kang Abu benar-benar dijawab langsung oleh mereka?</summary>
+                    <p>Anda akan berinteraksi dengan AI yang dilatih secara khusus dengan gaya komunikasi dan filosofi mereka untuk memberikan pengalaman otentik.</p>
+                </details>
+                 <details>
+                    <summary>Bagaimana proses pembayaran dilakukan?</summary>
+                    <p>Pembayaran dilakukan melalui payment gateway Xendit yang aman. Anda akan menerima tautan pembayaran untuk memulai dan memperpanjang langganan.</p>
+                </details>
+                 <details>
+                    <summary>Apa saja program Add-On yang tersedia?</summary>
+                    <p>Saat ini kami sedang mengembangkan program add-on intensif. Nantikan informasi selanjutnya!</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon -->
+    <section class="coming-soon">
+        <div class="container">
+            <h3>Segera Hadir: Program Video yang Dipersonalisasi Sesuai Kebutuhan Anda.</h3>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <p>&copy; 2024 Teman Batin. All rights reserved.</p>
+        <div class="container">
+            <div class="footer-content">
+                <h4>Teman Batin</h4>
+                <div class="footer-links">
+                    <a href="#">Tentang Kami</a>
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                    <a href="#">Bantuan</a>
+                </div>
+                <div class="social-icons">
+                    <!-- Placeholder for social media icons -->
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 PT. Batin Sejahtera Indonesia. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>
